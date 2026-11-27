@@ -10,8 +10,8 @@ runtime, Sephiroth seeded into Elite Smash (`EDEN_LAN_FIGHTER_SEEDS=82:1700`).
 
 | Run | Start (UTC) | Plugins | The plugin's log |
 | --- | --- | --- | --- |
-| e13 | 2026-10-30 23:04 | none | none; `before.gif` (the pop-up appears) |
-| e14 | 2026-10-30 23:08 | 0.1.0 release `8e08dbd4…` | `result=installed role=owner hooks=popup guests=0 heap_allocations=0`; `after.gif` (no pop-up) |
+| e13 | 2026-10-30 23:04 | none | none; `before.mp4` (the pop-up appears) |
+| e14 | 2026-10-30 23:08 | 0.1.0 release `8e08dbd4…` | `result=installed role=owner hooks=popup guests=0 heap_allocations=0`; `after.mp4` (no pop-up) |
 | e15 | 2026-10-30 23:53 | 0.2.0 diag `a53711ad…` with `foreign=inline`, gsp-visualizer `d660002a…`, elite-rematch `689c423f…`, a share probe | `foreign=inline role=owner popup=branch/near guests=0 result=installed heap_allocations=0`, `diag suppressed total=1`, `diag standin popup_inline=1 popup_far=0` |
 | e16 | 2026-10-31 00:30 | the same, `foreign=far` | `foreign=far role=owner popup=chain/far guests=0 result=installed heap_allocations=0`, `diag suppressed total=1`, `diag standin popup_inline=0 popup_far=1` |
 

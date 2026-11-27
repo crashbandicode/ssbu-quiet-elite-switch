@@ -37,12 +37,50 @@ build on the Switch card (read back 2026-11-12). Details:
 
 ## Install
 
-Tested on: Super Smash Bros. Ultimate 13.0.5 · Switch firmware 23.5.0 · Atmosphère 1.12.2
+Quiet Elite Switch v0.2.0 (2026-11-13) hides the Quickplay pop-up when switching to a fighter outside Elite Smash.
 
-There is no published release. Build it (below), then copy
-`target/aarch64-skyline-switch/release/libssbu_quiet_elite_switch.nro` to
-`sd:/atmosphere/contents/01006A800016E000/romfs/skyline/plugins/`. The
-install line goes to `sd:/ultimate/ssbu-quiet-elite-switch/events.log`.
+### What you need
+
+| Thing | Upstream | Our fork | What the fork changes |
+| --- | --- | --- | --- |
+| Switch firmware | [23.5.0](https://en-americas-support.nintendo.com/app/answers/detail/a_id/22525) | — | — |
+| Super Smash Bros. Ultimate | 13.0.5 | — | — |
+| Atmosphère | [1.12.2](https://github.com/Atmosphere-NX/Atmosphere/releases/latest) | [RO cleanup](https://git.syntaxbyexample.com/intpa/atmosphere-ro-cleanup-p1) | Cleans up after a module fails to load. |
+| Skyline | [latest](https://github.com/skyline-dev/skyline/releases/latest) | [Skyline fork](https://git.syntaxbyexample.com/intpa/skyline) | Protects the logging queue when multiple threads write. |
+
+### Install
+
+1. Fully close Smash. Download `libssbu_quiet_elite_switch.nro` from [release v0.2.0](https://git.syntaxbyexample.com/intpa/ssbu-quiet-elite-switch/releases/tag/v0.2.0).
+2. Copy it to `sd:/atmosphere/contents/01006A800016E000/romfs/skyline/plugins/libssbu_quiet_elite_switch.nro` on the SD card. Replace the existing file if prompted.
+3. Start Smash.
+
+Keep `manifest.json` and `SHA256SUMS.txt` on your computer for checking the download.
+
+**Update:** Close Smash and replace the same NRO.
+
+**Uninstall:** Close Smash, delete the NRO from the path above and restart the game.
+
+### What changed
+
+| Feature | Change |
+| --- | --- |
+| Quickplay notice | Switch fighters without dismissing the Elite Smash notice. |
+| Compatibility | Works alongside plugins that intercept the same pop-up. |
+| Memory use | Uses 40 KiB of game memory, down from 464 KiB. |
+
+[Read the Quiet Elite Switch guide](https://git.syntaxbyexample.com/intpa/ssbu-quiet-elite-switch/src/tag/v0.2.0/docs/HOOK.md).
+
+### Tested on
+
+| Feature | Hardware | Eden |
+| --- | --- | --- |
+| Quickplay notice | Yes | Yes |
+| Compatibility with another pop-up hook | No | Yes (diagnostic build) |
+| Memory size calculated from binary | Not applicable | Not applicable |
+
+### Known limits
+
+- The screen still changes back to standard Quickplay. Matchmaking and GSP follow the usual rules.
 
 ## Build
 

@@ -11,18 +11,17 @@ back from the Elite Smash colours.
 
 **Before** (no plugin):
 
-<video src="https://git.syntaxbyexample.com/intpa/ssbu-quiet-elite-switch/media/blob/4b1ea8a840cee39848f9d53353990744e40fbccd" aria-label="Before: the pop-up appears" autoplay muted loop playsinline controls></video> [Open the clip](docs/media/before.mp4)
+<video src="https://git.syntaxbyexample.com/intpa/ssbu-quiet-elite-switch/media/blob/2a86b45b8b968ddd79830d506bfeadbaed6baa75" aria-label="Before: the pop-up appears" autoplay muted loop playsinline controls></video> [Open the clip](docs/media/before.mp4)
 
 **After** (with the plugin):
 
-<video src="https://git.syntaxbyexample.com/intpa/ssbu-quiet-elite-switch/media/blob/efee8d0220096188119c6f1901492595037062c8" aria-label="After: no pop-up" autoplay muted loop playsinline controls></video> [Open the clip](docs/media/after.mp4)
+<video src="https://git.syntaxbyexample.com/intpa/ssbu-quiet-elite-switch/media/blob/87371581f10bf16d735b970dca22f6b6c047269a" aria-label="After: no pop-up" autoplay muted loop playsinline controls></video> [Open the clip](docs/media/after.mp4)
 
-*Eden, 2026-10-30, runs e13 (no plugin) and e14 (0.1.0, NRO `8e08dbd4…`):
-Sephiroth is in Elite Smash, so the character select opens as Quickplay
-(Elite Smash). Selecting him, then Pyra/Mythra (not in Elite Smash): without
-the plugin the game stops on "You haven't unlocked Elite Smash with this
-fighter. Returning to standard matchmaking."; with it, the screen goes
-straight back to Quickplay and Ready to Fight.*
+*Eden, 2026-11-29, without the plugin and with 0.2.0 (NRO `c65d9cc2…`):
+Sephiroth is in Elite Smash. Selecting him, then Pyra/Mythra (not in Elite
+Smash): without the plugin the game stops on "You haven't unlocked Elite Smash
+with this fighter. Returning to standard matchmaking."; with it, the screen
+goes straight to Ready to Fight.*
 
 - It changes nothing unless the game is 13.0.5 and the code it hooks is the
   13.0.5 code, or another plugin's hook on it.

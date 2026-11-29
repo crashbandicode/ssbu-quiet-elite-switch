@@ -2,6 +2,7 @@
 
 2026-11-13. What the README's "Tested" line rests on, gathered from the run
 folders and card copies named here. Nothing below is newer than its date.
+The section "Re-filmed README clips" is from 2026-11-29.
 
 ## Eden
 
@@ -10,8 +11,8 @@ runtime, Sephiroth seeded into Elite Smash (`EDEN_LAN_FIGHTER_SEEDS=82:1700`).
 
 | Run | Start (UTC) | Plugins | The plugin's log |
 | --- | --- | --- | --- |
-| e13 | 2026-10-30 23:04 | none | none; `before.mp4` (the pop-up appears) |
-| e14 | 2026-10-30 23:08 | 0.1.0 release `8e08dbd4…` | `result=installed role=owner hooks=popup guests=0 heap_allocations=0`; `after.mp4` (no pop-up) |
+| e13 | 2026-10-30 23:04 | none | none; the pop-up appeared in the original footage |
+| e14 | 2026-10-30 23:08 | 0.1.0 release `8e08dbd4…` | `result=installed role=owner hooks=popup guests=0 heap_allocations=0`; no pop-up in the original footage |
 | e15 | 2026-10-30 23:53 | 0.2.0 diag `a53711ad…` with `foreign=inline`, gsp-visualizer `d660002a…`, elite-rematch `689c423f…`, a share probe | `foreign=inline role=owner popup=branch/near guests=0 result=installed heap_allocations=0`, `diag suppressed total=1`, `diag standin popup_inline=1 popup_far=0` |
 | e16 | 2026-10-31 00:30 | the same, `foreign=far` | `foreign=far role=owner popup=chain/far guests=0 result=installed heap_allocations=0`, `diag suppressed total=1`, `diag standin popup_inline=0 popup_far=1` |
 
@@ -24,6 +25,20 @@ and `PREP-eNN.json` (plugins and sha256), `runs/eNN/console.log` (no
 plugin's log in `profiles/y/user/sdmc/ultimate/ssbu-quiet-elite-switch.before-eMM/events.log`,
 which holds the run before `eMM` (e14 in `.before-e15`, e15 in `.before-e16`,
 e16 in `.before-e17`).
+
+### Re-filmed README clips
+
+On 2026-11-29 both Edens used Eden release fps-stub-cost-2026.11.29
+(AppImage `4a2924b9…`) and card lineup `20261128-1257Z`. The before run
+excluded four plugins, including quiet-elite-switch.
+
+| Run | Plugin | README clip | Observed |
+| --- | --- | --- | --- |
+| x3-xo-a-yoga-3 | absent | `before.mp4` | The notice appears. |
+| x3-xw-a-yoga-5 | 0.2.0 release NRO `c65d9cc2…` | `after.mp4` | Ready to Fight appears without the notice. |
+
+- `x3-xo-a-yoga-3/Q1b`: take `quiet-before`; cut 2.75–11.75 s of the take; 9.000 s; 60 distinct frames in every second of the cut.
+- `x3-xw-a-yoga-5/Q1a`: take `quiet-after`; cut 2.75–11.75 s of the take; 9.000 s; 60 distinct frames in every second of the cut.
 
 ## Switch
 

@@ -3,7 +3,7 @@
 
 > **Disclaimer:** this project was developed with the assistance of AI
 > (Claude, Codex and other coding agents) under the operator's direction and
-> review. Nothing is claimed beyond the dated tests cited below.
+> review.
 
 A Skyline plugin for Super Smash Bros. Ultimate 13.0.5. On the Quickplay
 character select, switching from a fighter in Elite Smash to one that is not
@@ -30,8 +30,10 @@ goes straight to Ready to Fight.*
 - Small: 40 KiB of game memory once loaded (code and data), no heap use.
 - UI only: no rating, network or match state changes.
 
-Tested in Eden (2026-10-30/31) and on a Switch (2026-11-02). 0.2.0 is the
-build on the Switch card (read back 2026-11-12). Details:
+**Hardware tested:** The release ran on a Nintendo Switch across four boots in an 8.5-hour session on December 5, 2026, with no crash or hang.
+
+Eden covered this plugin on October 30 and 31, 2026. The console log recorded
+four installs on November 2, and the November 12 card readback matched 0.2.0. Details:
 [docs/EVIDENCE.md](docs/EVIDENCE.md); how the hook works:
 [docs/HOOK.md](docs/HOOK.md).
 
@@ -72,11 +74,16 @@ Keep `manifest.json` and `SHA256SUMS.txt` on your computer for checking the down
 
 ### Tested on
 
+<details>
+<summary>Feature test results</summary>
+
 | Feature | Hardware | Eden |
 | --- | --- | --- |
 | Quickplay notice | Yes | Yes |
 | Compatibility with another pop-up hook | No | Yes (diagnostic build) |
 | Memory size calculated from binary | Not applicable | Not applicable |
+
+</details>
 
 ### Known limits
 

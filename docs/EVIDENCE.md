@@ -55,6 +55,8 @@ excluded four plugins, including quiet-elite-switch.
 - 2026-11-12: still `c65d9cc2…` (readback in
   `/home/intpa/smash-training-lobby/artifacts/card-install-detector-0.5.1/verify.json`).
 
+- 2026-12-05: the developer confirmed that Quickplay notice suppression worked on a Nintendo Switch.
+
 ## Size
 
 `tools/build/nro_size.py` (ssbu-mod-playbook) on `c65d9cc2…`: text 20,480,

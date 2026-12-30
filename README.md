@@ -38,6 +38,8 @@ four installs on November 2, and the November 12 card readback matched 0.2.0. De
 
 ## Install
 
+**v0.2.1** (2026-12-29) is the current release. Maintenance release: rebuilt with a repaired Switch toolchain. It fixes a memory error that could cause crashes; nothing else changed. It behaves as v0.2.0, described below. Tested in Eden, not yet on a Switch. [Download](https://git.syntaxbyexample.com/intpa/ssbu-quiet-elite-switch/releases/tag/v0.2.1)
+
 Quiet Elite Switch v0.2.0 (2026-11-13) hides the Quickplay pop-up when switching to a fighter outside Elite Smash.
 
 ### What you need
@@ -51,7 +53,7 @@ Quiet Elite Switch v0.2.0 (2026-11-13) hides the Quickplay pop-up when switching
 
 ### Install
 
-1. Fully close Smash. Download `libssbu_quiet_elite_switch.nro` from [release v0.2.0](https://git.syntaxbyexample.com/intpa/ssbu-quiet-elite-switch/releases/tag/v0.2.0).
+1. Fully close Smash. Download `libssbu_quiet_elite_switch.nro` from [release v0.2.1](https://git.syntaxbyexample.com/intpa/ssbu-quiet-elite-switch/releases/tag/v0.2.1).
 2. Copy it to `sd:/atmosphere/contents/01006A800016E000/romfs/skyline/plugins/libssbu_quiet_elite_switch.nro` on the SD card. Replace the existing file if prompted.
 3. Start Smash.
 

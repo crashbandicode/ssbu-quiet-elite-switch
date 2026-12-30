@@ -1,6 +1,6 @@
 [package]
 name = "ssbu-quiet-elite-switch"
-version = "0.2.0"
+version = "0.2.1"
 edition = "2021"
 publish = false
 description = "Skyline plugin for Super Smash Bros. Ultimate 13.0.5 that stops the pop-up the Quickplay character select shows when you switch from a fighter in Elite Smash to one that is not"
